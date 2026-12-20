@@ -7,8 +7,6 @@ Those three numbers become one point of a 3D point cloud.
 
 I designed the body in Onshape and 3D printed it at the Sorbonne Université FabLab.
 
-![Wiring](wiring/wiring_diagram.png)
-
 ## How it works
 
 1. The stepper turns the head to a pan angle (every 5 degrees, a full 360 degree turn).
@@ -83,6 +81,8 @@ Taken from `firmware/scanner_3d/scanner_3d.ino`.
 
 The stepper and the LEDs share one shift register. That saves Arduino pins for the LCD.
 
+All modules get 5V and GND from the Arduino. The 74HC595 has MR (10) on 5V and OE (13) on GND.
+
 ## 3D printed parts
 
 STL files are in `cad/stl`. They are already turned to the best print orientation, so do not rotate them in the slicer.
@@ -101,7 +101,7 @@ I printed them in PLA on a Prusa MK4S, 0.2 mm layers, 15 % infill, with very few
 
 ## How to run it
 
-1. Wire everything like the diagram above.
+1. Wire everything like the pin table above.
 2. Open `firmware/scanner_3d/scanner_3d.ino` in the Arduino IDE.
 3. Select **Arduino Uno** and the right port, then upload.
 4. Open the Serial Monitor at **9600 baud**.
@@ -125,6 +125,7 @@ By default it also starts a scan on its own every 30 seconds (`AUTO_SCAN` at the
 
 - [x] CAD design finished (Onshape)
 - [x] Wiring finished
+- [ ] KiCad schematic
 - [x] Firmware written
 - [ ] Printing the parts
 - [ ] Bluetooth receiver and 3D point cloud viewer
