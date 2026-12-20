@@ -121,17 +121,6 @@ END
 
 By default it also starts a scan on its own every 30 seconds (`AUTO_SCAN` at the top of the code).
 
-## Current status
-
-- [x] CAD design finished (Onshape)
-- [x] Wiring finished
-- [ ] KiCad schematic
-- [x] Firmware written
-- [ ] Printing the parts
-- [ ] Bluetooth receiver and 3D point cloud viewer
-- [ ] First real scan of a room
-- [ ] Hand calculations and FEA
-- [ ] Video of it scanning
 
 ## Limitations
 
